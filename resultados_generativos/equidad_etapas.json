@@ -1,0 +1,280 @@
+{
+  "regimenes": {
+    "Sin mitigación (solo reales)": {
+      "test": {
+        "inmaduro": {
+          "media": 0.9942154884338379,
+          "desv": 0.002045133677142622
+        },
+        "semimaduro": {
+          "media": 0.8478747208913168,
+          "desv": 0.016741204736245387
+        },
+        "maduro": {
+          "media": 0.9859943985939026,
+          "desv": 0.002287105132383018
+        },
+        "sobremaduro": {
+          "media": 0.5,
+          "desv": 0.0
+        },
+        "brecha_recall": {
+          "media": 0.4942154884338379,
+          "desv": 0.002045133677142622
+        },
+        "razon_recall": {
+          "media": 0.5029112145195348,
+          "desv": 0.0010360116884195315
+        },
+        "accuracy": {
+          "media": 0.9667009909947714,
+          "desv": 0.0021161644243428996
+        }
+      },
+      "val_test": {
+        "inmaduro": {
+          "media": 0.9914073944091797,
+          "desv": 0.0020951198394765424
+        },
+        "semimaduro": {
+          "media": 0.872685174147288,
+          "desv": 0.0075601490209189735
+        },
+        "maduro": {
+          "media": 0.9823957284291586,
+          "desv": 0.0014319381035176844
+        },
+        "sobremaduro": {
+          "media": 0.21052631735801697,
+          "desv": 0.0
+        },
+        "brecha_recall": {
+          "media": 0.7808810770511627,
+          "desv": 0.0020951198394765424
+        },
+        "razon_recall": {
+          "media": 0.21235191522233035,
+          "desv": 0.000449430306967022
+        },
+        "accuracy": {
+          "media": 0.9611769517262777,
+          "desv": 0.0003336852080877286
+        }
+      }
+    },
+    "Mitigación A: sobremuestreo + aumento clásico": {
+      "test": {
+        "inmaduro": {
+          "media": 0.9927693605422974,
+          "desv": 0.002045133677142622
+        },
+        "semimaduro": {
+          "media": 0.8344519138336182,
+          "desv": 0.019244567186501426
+        },
+        "maduro": {
+          "media": 0.9523809552192688,
+          "desv": 0.00396138229153893
+        },
+        "sobremaduro": {
+          "media": 0.75,
+          "desv": 0.0
+        },
+        "brecha_recall": {
+          "media": 0.24276936054229736,
+          "desv": 0.002045133677142622
+        },
+        "razon_recall": {
+          "media": 0.7554656781147071,
+          "desv": 0.0015540175326292972
+        },
+        "accuracy": {
+          "media": 0.9526261687278748,
+          "desv": 0.003363521587709065
+        }
+      },
+      "val_test": {
+        "inmaduro": {
+          "media": 0.9908148050308228,
+          "desv": 0.001510812401894911
+        },
+        "semimaduro": {
+          "media": 0.8572530945142111,
+          "desv": 0.010747219252487089
+        },
+        "maduro": {
+          "media": 0.9445082147916158,
+          "desv": 0.007098056453873247
+        },
+        "sobremaduro": {
+          "media": 0.8070175449053446,
+          "desv": 0.06564310590024276
+        },
+        "brecha_recall": {
+          "media": 0.1926910082499186,
+          "desv": 0.05446108431081728
+        },
+        "razon_recall": {
+          "media": 0.8055535221221227,
+          "desv": 0.054915238655619245
+        },
+        "accuracy": {
+          "media": 0.949325700600942,
+          "desv": 0.003933952295554403
+        }
+      }
+    },
+    "Mitigación B: sintéticos del generador nítido": {
+      "test": {
+        "inmaduro": {
+          "media": 0.9927693605422974,
+          "desv": 0.001022566838571311
+        },
+        "semimaduro": {
+          "media": 0.8590604066848755,
+          "desv": 0.014498285598560525
+        },
+        "maduro": {
+          "media": 0.9859943985939026,
+          "desv": 0.002287105132383018
+        },
+        "sobremaduro": {
+          "media": 0.5,
+          "desv": 0.0
+        },
+        "brecha_recall": {
+          "media": 0.49276936054229736,
+          "desv": 0.001022566838571311
+        },
+        "razon_recall": {
+          "media": 0.5036421859141708,
+          "desv": 0.0005191368584190564
+        },
+        "accuracy": {
+          "media": 0.9677308599154154,
+          "desv": 0.0012844474380946192
+        }
+      },
+      "val_test": {
+        "inmaduro": {
+          "media": 0.9902222156524658,
+          "desv": 0.0014515416039675687
+        },
+        "semimaduro": {
+          "media": 0.8757716019948324,
+          "desv": 0.010409524197471863
+        },
+        "maduro": {
+          "media": 0.9804822206497192,
+          "desv": 0.002480189548586452
+        },
+        "sobremaduro": {
+          "media": 0.35087718566258747,
+          "desv": 0.02481076794925154
+        },
+        "brecha_recall": {
+          "media": 0.6393450299898783,
+          "desv": 0.023564875146367854
+        },
+        "razon_recall": {
+          "media": 0.3543107983645534,
+          "desv": 0.024629718753484752
+        },
+        "accuracy": {
+          "media": 0.9615856011708578,
+          "desv": 0.0005779456846803862
+        }
+      }
+    },
+    "Mitigación C: sobremuestreo + sintéticos nítidos + aumento": {
+      "test": {
+        "inmaduro": {
+          "media": 0.9920462965965271,
+          "desv": 0.001022566838571311
+        },
+        "semimaduro": {
+          "media": 0.8322147528330485,
+          "desv": 0.009491357893057308
+        },
+        "maduro": {
+          "media": 0.9635854363441467,
+          "desv": 0.00396138229153893
+        },
+        "sobremaduro": {
+          "media": 0.5,
+          "desv": 0.0
+        },
+        "brecha_recall": {
+          "media": 0.4920462965965271,
+          "desv": 0.001022566838571311
+        },
+        "razon_recall": {
+          "media": 0.5040092711071227,
+          "desv": 0.0005191368584190564
+        },
+        "accuracy": {
+          "media": 0.9550291895866394,
+          "desv": 0.0009709790959939767
+        }
+      },
+      "val_test": {
+        "inmaduro": {
+          "media": 0.9896296262741089,
+          "desv": 0.001676095871581234
+        },
+        "semimaduro": {
+          "media": 0.8572530945142111,
+          "desv": 0.004756474141663376
+        },
+        "maduro": {
+          "media": 0.9556065599123637,
+          "desv": 0.0032921232639506475
+        },
+        "sobremaduro": {
+          "media": 0.6491227944691976,
+          "desv": 0.06564311121024463
+        },
+        "brecha_recall": {
+          "media": 0.3405068318049113,
+          "desv": 0.06406169871011977
+        },
+        "razon_recall": {
+          "media": 0.6558208342672581,
+          "desv": 0.06522167819875292
+        },
+        "accuracy": {
+          "media": 0.9515052437782288,
+          "desv": 0.00038530648908659325
+        }
+      }
+    }
+  },
+  "semillas": [
+    0,
+    1,
+    2
+  ],
+  "epocas": 10,
+  "muestras_por_etapa": {
+    "train": {
+      "inmaduro": 2228,
+      "semimaduro": 1060,
+      "maduro": 1758,
+      "sobremaduro": 63
+    },
+    "test": {
+      "inmaduro": 461,
+      "semimaduro": 149,
+      "maduro": 357,
+      "sobremaduro": 4
+    },
+    "val_test": {
+      "inmaduro": 1125,
+      "semimaduro": 432,
+      "maduro": 871,
+      "sobremaduro": 19
+    }
+  },
+  "sobremaduros_anadidos": 997,
+  "definicion": "brecha_recall = recall máximo - mínimo entre etapas; razon_recall = mínimo / máximo"
+}

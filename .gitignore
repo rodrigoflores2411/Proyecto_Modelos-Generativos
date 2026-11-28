@@ -1,0 +1,41 @@
+# Python y entorno
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+.env
+.env.*
+
+# Datos: no se redistribuyen (dataset de Roboflow) y la caché supera el límite de 100 MB por archivo de GitHub.
+# Se regeneran con recuperar_dataset_yolo.ipynb y el notebook principal.
+data/raw/
+data/crops/
+data/cache/
+data/dataset_local.yaml
+data/dataset_eval.yaml
+
+# Copias redundantes y archivos del sistema
+runs_retrained/**/weights/last.pt
+models/*_parcial.pt
+weights_backup/
+*.joblib
+Thumbs.db
+desktop.ini
+~$*
+
+# Informes y documentos: se conservan solo en el equipo local.
+docs/
+informe/
+resultados_inferencia/*.html
+*.pdf
+*.doc
+*.docx
+*.odt
+*.ppt
+*.pptx
+
+# Historial local y salidas redundantes de entrenamiento.
+runs/
+runs_retrained/
+notebooks_antiguos/
+yolov8n-seg.pt

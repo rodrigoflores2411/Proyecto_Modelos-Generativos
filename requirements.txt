@@ -1,0 +1,16 @@
+# Instalar PyTorch apropiado para CUDA desde https://pytorch.org/get-started/locally/
+numpy>=1.26,<3
+pillow>=10
+opencv-python-headless>=4.8
+pyyaml>=6
+matplotlib>=3.8
+scikit-learn>=1.4
+joblib>=1.3
+torch>=2.3
+torchvision>=0.18
+ultralytics>=8.3
+streamlit>=1.41
+pandas>=2.1
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.18

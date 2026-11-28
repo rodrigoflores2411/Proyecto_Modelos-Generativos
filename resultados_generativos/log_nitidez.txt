@@ -1,0 +1,59 @@
+[12:52:10] Entrenando CVAE de latente espacial (12 épocas, GAN desde la 7)
+[12:58:12]   AE época 01: l1=0.1954 perc=1.7029 val_l1=0.1326 val_perc=1.0996 val_kl=3291 d=0.000 (359s)
+[13:04:47]   AE época 02: l1=0.0903 perc=0.9504 val_l1=0.0829 val_perc=0.9100 val_kl=3420 d=0.000 (394s)
+[13:12:00]   AE época 03: l1=0.0707 perc=0.7736 val_l1=0.0680 val_perc=0.7592 val_kl=3466 d=0.000 (432s)
+[13:19:14]   AE época 04: l1=0.0622 perc=0.6728 val_l1=0.0717 val_perc=0.6640 val_kl=3565 d=0.000 (433s)
+[13:26:25]   AE época 05: l1=0.0565 perc=0.5967 val_l1=0.0586 val_perc=0.5990 val_kl=3643 d=0.000 (430s)
+[13:33:38]   AE época 06: l1=0.0518 perc=0.5419 val_l1=0.0493 val_perc=0.5597 val_kl=3640 d=0.000 (433s)
+[13:42:01]   AE época 07 +GAN: l1=0.0494 perc=0.5083 val_l1=0.0504 val_perc=0.5408 val_kl=3679 d=1.936 (502s)
+[13:49:16]   AE época 08 +GAN: l1=0.0478 perc=0.4775 val_l1=0.0518 val_perc=0.5148 val_kl=3756 d=1.848 (434s)
+[13:57:53]   AE época 09 +GAN: l1=0.0462 perc=0.4595 val_l1=0.0499 val_perc=0.5097 val_kl=3687 d=1.826 (516s)
+[14:05:47]   AE época 10 +GAN: l1=0.0461 perc=0.4493 val_l1=0.0427 val_perc=0.4634 val_kl=3716 d=1.849 (474s)
+[14:13:21]   AE época 11 +GAN: l1=0.0455 perc=0.4272 val_l1=0.0491 val_perc=0.4577 val_kl=3710 d=1.869 (453s)
+[14:20:46]   AE época 12 +GAN: l1=0.0441 perc=0.4146 val_l1=0.0537 val_perc=0.4377 val_kl=3723 d=1.872 (443s)
+[14:20:47] Extrayendo activaciones Inception de todos los recortes reales (una sola vez)...
+[14:30:01] Comparando el autoencoder con y sin pérdida adversaria (reconstrucción, solo validación)
+[14:30:55]   reconstrucción con GAN: KID×1000 (val) = 36.74
+[14:31:47]   reconstrucción sin GAN: KID×1000 (val) = 42.55
+[14:31:47] Entrenando Flow Matching sobre el latente espacial (6000 pasos)
+[14:31:47]   Codificando recortes de train con sus 8 simetrías...
+[14:36:59]   FM paso 250/6000: train=1.4597 val(EMA)=1.1088 (2.3 min)
+[14:39:29]   FM paso 500/6000: train=0.9290 val(EMA)=0.8368 (4.8 min)
+[14:41:42]   FM paso 750/6000: train=0.8088 val(EMA)=0.7666 (7.1 min)
+[14:44:00]   FM paso 1000/6000: train=0.7703 val(EMA)=0.7366 (9.3 min)
+[14:46:15]   FM paso 1250/6000: train=0.7481 val(EMA)=0.7187 (11.6 min)
+[14:48:26]   FM paso 1500/6000: train=0.7356 val(EMA)=0.7068 (13.8 min)
+[14:50:42]   FM paso 1750/6000: train=0.7247 val(EMA)=0.6978 (16.0 min)
+[14:52:56]   FM paso 2000/6000: train=0.7159 val(EMA)=0.6909 (18.3 min)
+[14:55:10]   FM paso 2250/6000: train=0.7092 val(EMA)=0.6854 (20.5 min)
+[14:57:23]   FM paso 2500/6000: train=0.7028 val(EMA)=0.6809 (22.7 min)
+[14:59:35]   FM paso 2750/6000: train=0.6983 val(EMA)=0.6772 (24.9 min)
+[15:01:54]   FM paso 3000/6000: train=0.6956 val(EMA)=0.6741 (27.3 min)
+[15:04:37]   FM paso 3250/6000: train=0.6942 val(EMA)=0.6713 (30.0 min)
+[15:07:21]   FM paso 3500/6000: train=0.6899 val(EMA)=0.6690 (32.7 min)
+[15:10:03]   FM paso 3750/6000: train=0.6860 val(EMA)=0.6669 (35.4 min)
+[15:12:42]   FM paso 4000/6000: train=0.6834 val(EMA)=0.6651 (38.0 min)
+[15:15:30]   FM paso 4250/6000: train=0.6803 val(EMA)=0.6637 (40.9 min)
+[15:18:20]   FM paso 4500/6000: train=0.6782 val(EMA)=0.6624 (43.7 min)
+[15:20:58]   FM paso 4750/6000: train=0.6758 val(EMA)=0.6614 (46.3 min)
+[15:23:48]   FM paso 5000/6000: train=0.6759 val(EMA)=0.6606 (49.2 min)
+[15:26:35]   FM paso 5250/6000: train=0.6750 val(EMA)=0.6599 (51.9 min)
+[15:29:23]   FM paso 5500/6000: train=0.6753 val(EMA)=0.6593 (54.7 min)
+[15:32:07]   FM paso 5750/6000: train=0.6727 val(EMA)=0.6589 (57.5 min)
+[15:34:30]   FM paso 6000/6000: train=0.6710 val(EMA)=0.6585 (59.8 min)
+[15:34:31] Calidad generativa del modelo nítido
+[15:36:23]   Generador nítido · reconstrucción: FID=69.80 KID×1000=35.89±1.17 (solo val 34.65)
+[15:39:16]   Generador nítido · Flow Matching (guía 1): FID=105.84 KID×1000=72.70±2.36 (solo val 70.48)
+[15:43:39]   Generador nítido · Flow Matching (guía 1.5): FID=103.08 KID×1000=69.21±2.18 (solo val 67.03)
+[15:48:01]   Generador nítido · Flow Matching (guía 2.5): FID=100.09 KID×1000=65.27±2.16 (solo val 63.17)
+[15:48:01] KID por etapa y prueba de memorización
+[15:49:14]   inmaduro: KID=83.2 | memorización {'dist_mediana_generado_a_train': 11.251169204711914, 'dist_mediana_real_val_a_train': 10.868515014648438, 'fraccion_generados_mas_cerca_que_la_mediana_real': 0.36, 'reales_train': 2228}
+[15:50:35]   semimaduro: KID=71.0 | memorización {'dist_mediana_generado_a_train': 11.849849700927734, 'dist_mediana_real_val_a_train': 11.023080825805664, 'fraccion_generados_mas_cerca_que_la_mediana_real': 0.21666666666666667, 'reales_train': 1060}
+[15:51:58]   maduro: KID=67.8 | memorización {'dist_mediana_generado_a_train': 12.673887252807617, 'dist_mediana_real_val_a_train': 11.489713668823242, 'fraccion_generados_mas_cerca_que_la_mediana_real': 0.22666666666666666, 'reales_train': 1758}
+[15:53:11]   sobremaduro: KID=157.7 | memorización {'dist_mediana_generado_a_train': 16.267295837402344, 'dist_mediana_real_val_a_train': 12.028172492980957, 'fraccion_generados_mas_cerca_que_la_mediana_real': 0.0, 'reales_train': 63}
+[15:53:11] Consistencia de la condición y utilidad de los sintéticos nítidos
+[16:00:38]   consistencia: {'Flow Matching nítido (guía 1)': {'global': 0.7316666841506958, 'inmaduro': 0.996666669845581, 'semimaduro': 0.8899999856948853, 'maduro': 0.9766666889190674, 'sobremaduro': 0.06333333253860474}, 'Flow Matching nítido (guía 2.5)': {'global': 0.8274999856948853, 'inmaduro': 1.0, 'semimaduro': 0.9900000095367432, 'maduro': 1.0, 'sobremaduro': 0.3199999928474426}}
+[16:13:40]   Reales + sintéticos nítidos: {'accuracy': {'media': 0.961585615038823, 'desv': 0.0005779377042800148}, 'f1_macro': {'media': 0.8247295307784728, 'desv': 0.00806807242079293}, 'recall_sobremaduro': {'media': 0.3508771929824561, 'desv': 0.024810764252159563}}
+[16:23:04]   Reales + sintéticos nítidos + aumento clásico: {'accuracy': {'media': 0.9595422966898243, 'desv': 0.0014544446604047277}, 'f1_macro': {'media': 0.8157866892333857, 'desv': 0.010551916580958982}, 'recall_sobremaduro': {'media': 0.3157894736842105, 'desv': 0.0}}
+[16:23:04] Generando figuras...
+[16:23:19] Listo. Resultados en .\resultados_generativos

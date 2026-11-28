@@ -1,0 +1,503 @@
+{
+  "datos": {
+    "train": {
+      "recortes": 5109,
+      "por_etapa": {
+        "inmaduro": 2228,
+        "semimaduro": 1060,
+        "maduro": 1758,
+        "sobremaduro": 63
+      }
+    },
+    "val": {
+      "recortes": 1476,
+      "por_etapa": {
+        "inmaduro": 664,
+        "semimaduro": 283,
+        "maduro": 514,
+        "sobremaduro": 15
+      }
+    },
+    "test": {
+      "recortes": 971,
+      "por_etapa": {
+        "inmaduro": 461,
+        "semimaduro": 149,
+        "maduro": 357,
+        "sobremaduro": 4
+      }
+    }
+  },
+  "calidad_generativa": {
+    "Reales de train (piso de referencia)": {
+      "fid": 23.912924797201867,
+      "kid_x1000": 1.1815977388877297,
+      "kid_desv": 0.5391062040333121,
+      "n": 1000
+    },
+    "CVAE anterior (125 recortes) · prior": {
+      "fid": 354.5180379979698,
+      "kid_x1000": 365.7701619055052,
+      "kid_desv": 2.869680953507733,
+      "n": 1000
+    },
+    "CVAE anterior (125 recortes) · reconstrucción": {
+      "fid": 388.62392002470915,
+      "kid_x1000": 419.26659749594796,
+      "kid_desv": 2.6495176475582114,
+      "n": 1000
+    },
+    "VAE sin condición β=5e-05 · prior": {
+      "fid": 223.37340360194372,
+      "kid_x1000": 178.8413518758796,
+      "kid_desv": 1.918886553519873,
+      "n": 1000
+    },
+    "CVAE β=0.0005 · reconstrucción": {
+      "fid": 317.2712375727641,
+      "kid_x1000": 311.43107381505087,
+      "kid_desv": 4.77556875315857,
+      "n": 1000
+    },
+    "CVAE β=0.0005 · prior": {
+      "fid": 293.77318690567245,
+      "kid_x1000": 281.6603787914084,
+      "kid_desv": 4.816031795773018,
+      "n": 1000
+    },
+    "CVAE β=0.0005 · RealNVP": {
+      "fid": 286.3277995825292,
+      "kid_x1000": 268.7468994483273,
+      "kid_desv": 3.925939059788638,
+      "n": 1000
+    },
+    "CVAE β=0.0005 · Flow Matching": {
+      "fid": 286.52632636575294,
+      "kid_x1000": 269.5407366819953,
+      "kid_desv": 4.487808781341185,
+      "n": 1000
+    },
+    "CVAE β=5e-05 · reconstrucción": {
+      "fid": 250.62945926675252,
+      "kid_x1000": 230.40920934729078,
+      "kid_desv": 4.318873103546227,
+      "n": 1000
+    },
+    "CVAE β=5e-05 · prior": {
+      "fid": 221.47265769901196,
+      "kid_x1000": 177.6003484540661,
+      "kid_desv": 1.9079751203722668,
+      "n": 1000
+    },
+    "CVAE β=5e-05 · RealNVP": {
+      "fid": 251.52073694712215,
+      "kid_x1000": 241.27490709355277,
+      "kid_desv": 4.3946346039540805,
+      "n": 1000
+    },
+    "CVAE β=5e-05 · Flow Matching": {
+      "fid": 253.93371967932683,
+      "kid_x1000": 245.5685596525777,
+      "kid_desv": 4.574681136906815,
+      "n": 1000
+    },
+    "CVAE β=5e-06 · reconstrucción": {
+      "fid": 220.50512571107666,
+      "kid_x1000": 188.87495169704977,
+      "kid_desv": 3.2976599211690267,
+      "n": 1000
+    },
+    "CVAE β=5e-06 · prior": {
+      "fid": 251.95522926389683,
+      "kid_x1000": 228.15213585199893,
+      "kid_desv": 2.2336941642102706,
+      "n": 1000
+    },
+    "CVAE β=5e-06 · RealNVP": {
+      "fid": 232.48178608905954,
+      "kid_x1000": 208.8241322732306,
+      "kid_desv": 3.872621427106405,
+      "n": 1000
+    },
+    "CVAE β=5e-06 · Flow Matching": {
+      "fid": 232.87455707332424,
+      "kid_x1000": 207.99036683359108,
+      "kid_desv": 3.739898812721859,
+      "n": 1000
+    }
+  },
+  "reconstruccion_test": {
+    "CVAE anterior (125 recortes)": {
+      "mse_test": 0.04144979268312454,
+      "kl_test": 4.9436140060424805
+    },
+    "VAE sin condición β=5e-05": {
+      "mse_test": 0.0059539033100008965,
+      "kl_test": 42.49791717529297
+    },
+    "CVAE β=0.0005": {
+      "mse_test": 0.009751804172992706,
+      "kl_test": 8.828253746032715,
+      "mse_por_etapa": {
+        "inmaduro": 0.00949027854949236,
+        "semimaduro": 0.013127659447491169,
+        "maduro": 0.008637792430818081,
+        "sobremaduro": 0.013567396439611912
+      }
+    },
+    "CVAE β=5e-05": {
+      "mse_test": 0.0060869790613651276,
+      "kl_test": 42.777313232421875,
+      "mse_por_etapa": {
+        "inmaduro": 0.005760892294347286,
+        "semimaduro": 0.00787491723895073,
+        "maduro": 0.00572733860462904,
+        "sobremaduro": 0.009165854193270206
+      }
+    },
+    "CVAE β=5e-06": {
+      "mse_test": 0.004873216617852449,
+      "kl_test": 123.72190856933594,
+      "mse_por_etapa": {
+        "inmaduro": 0.0044657448306679726,
+        "semimaduro": 0.007010655011981726,
+        "maduro": 0.004476114641875029,
+        "sobremaduro": 0.007656212896108627
+      }
+    }
+  },
+  "beta_seleccionado": 5e-06,
+  "criterio_seleccion": "menor KID de las muestras de Flow Matching frente a val+test",
+  "referencia": "2447 recortes reales de val+test; 1000 imágenes por conjunto generado, con la misma distribución de etapas; Inception-v3 de torchvision",
+  "kid_por_etapa": {
+    "prior": {
+      "inmaduro": {
+        "kid_x1000": 250.8391917504712,
+        "kid_desv": 1.9823434151049917,
+        "n_reales": 1782
+      },
+      "semimaduro": {
+        "kid_x1000": 246.7386594266997,
+        "kid_desv": 1.5007481700197018,
+        "n_reales": 748
+      },
+      "maduro": {
+        "kid_x1000": 239.3248127860321,
+        "kid_desv": 1.7997216959030786,
+        "n_reales": 1375
+      },
+      "sobremaduro": {
+        "kid_x1000": 285.31390311543447,
+        "kid_desv": 6.638271388340752,
+        "n_reales": 82
+      }
+    },
+    "RealNVP": {
+      "inmaduro": {
+        "kid_x1000": 224.37657410079356,
+        "kid_desv": 2.4667978807207755,
+        "n_reales": 1782
+      },
+      "semimaduro": {
+        "kid_x1000": 292.84383666235846,
+        "kid_desv": 1.466858393861731,
+        "n_reales": 748
+      },
+      "maduro": {
+        "kid_x1000": 230.0380971876554,
+        "kid_desv": 2.2687414845487583,
+        "n_reales": 1375
+      },
+      "sobremaduro": {
+        "kid_x1000": 317.7056332510627,
+        "kid_desv": 9.852238040594335,
+        "n_reales": 82
+      }
+    },
+    "Flow Matching": {
+      "inmaduro": {
+        "kid_x1000": 229.82407605222892,
+        "kid_desv": 2.487728294047852,
+        "n_reales": 1782
+      },
+      "semimaduro": {
+        "kid_x1000": 277.55856369210306,
+        "kid_desv": 1.477484272574436,
+        "n_reales": 748
+      },
+      "maduro": {
+        "kid_x1000": 225.69919193689933,
+        "kid_desv": 2.2635458773611066,
+        "n_reales": 1375
+      },
+      "sobremaduro": {
+        "kid_x1000": 295.9480463390167,
+        "kid_desv": 9.185552693717229,
+        "n_reales": 82
+      }
+    }
+  },
+  "utilidad_sinteticos": {
+    "regimenes": {
+      "Solo reales": {
+        "val": {
+          "accuracy": {
+            "media": 0.957542908762421,
+            "desv": 0.0008449994098405662
+          },
+          "f1_macro": {
+            "media": 0.771272170272784,
+            "desv": 0.0007438862265439847
+          },
+          "recall_sobremaduro": {
+            "media": 0.13333333333333333,
+            "desv": 0.0
+          }
+        },
+        "test": {
+          "accuracy": {
+            "media": 0.9667009955372469,
+            "desv": 0.002116173705104363
+          },
+          "f1_macro": {
+            "media": 0.8726979738100837,
+            "desv": 0.013439709212448516
+          },
+          "recall_sobremaduro": {
+            "media": 0.5,
+            "desv": 0.0
+          }
+        },
+        "val_test": {
+          "accuracy": {
+            "media": 0.9611769513690233,
+            "desv": 0.00033367248914087063
+          },
+          "f1_macro": {
+            "media": 0.7976753456721507,
+            "desv": 0.0019165822190007824
+          },
+          "recall_sobremaduro": {
+            "media": 0.21052631578947367,
+            "desv": 0.0
+          }
+        }
+      },
+      "Reales + aumento clásico": {
+        "val": {
+          "accuracy": {
+            "media": 0.9552845528455284,
+            "desv": 0.0014635819102095432
+          },
+          "f1_macro": {
+            "media": 0.7687094678232648,
+            "desv": 0.0015053156491433761
+          },
+          "recall_sobremaduro": {
+            "media": 0.13333333333333333,
+            "desv": 0.0
+          }
+        },
+        "test": {
+          "accuracy": {
+            "media": 0.964984552008239,
+            "desv": 0.0022247650869920686
+          },
+          "f1_macro": {
+            "media": 0.7690441210339977,
+            "desv": 0.080087837186136
+          },
+          "recall_sobremaduro": {
+            "media": 0.16666666666666666,
+            "desv": 0.23570226039551584
+          }
+        },
+        "val_test": {
+          "accuracy": {
+            "media": 0.9591336330200245,
+            "desv": 0.0017338131128398872
+          },
+          "f1_macro": {
+            "media": 0.7710037188099322,
+            "desv": 0.019838437467256304
+          },
+          "recall_sobremaduro": {
+            "media": 0.14035087719298245,
+            "desv": 0.049621528504319126
+          }
+        }
+      },
+      "Reales + sobremuestreo + aumento clásico": {
+        "val": {
+          "accuracy": {
+            "media": 0.9471544715447154,
+            "desv": 0.00439074573062863
+          },
+          "f1_macro": {
+            "media": 0.8236897639525491,
+            "desv": 0.015052206814091076
+          },
+          "recall_sobremaduro": {
+            "media": 0.8222222222222223,
+            "desv": 0.08314794192830982
+          }
+        },
+        "test": {
+          "accuracy": {
+            "media": 0.952626158599382,
+            "desv": 0.0033635286546970936
+          },
+          "f1_macro": {
+            "media": 0.775362043641434,
+            "desv": 0.007994505145290286
+          },
+          "recall_sobremaduro": {
+            "media": 0.75,
+            "desv": 0.0
+          }
+        },
+        "val_test": {
+          "accuracy": {
+            "media": 0.9493257049448304,
+            "desv": 0.003933940628849939
+          },
+          "f1_macro": {
+            "media": 0.8098367375836535,
+            "desv": 0.013060550635989487
+          },
+          "recall_sobremaduro": {
+            "media": 0.8070175438596491,
+            "desv": 0.06564311204866566
+          }
+        }
+      },
+      "Reales + sintéticos FM": {
+        "val": {
+          "accuracy": {
+            "media": 0.9577687443541102,
+            "desv": 0.0006387595132670103
+          },
+          "f1_macro": {
+            "media": 0.8039482541667559,
+            "desv": 0.009661636993157557
+          },
+          "recall_sobremaduro": {
+            "media": 0.24444444444444446,
+            "desv": 0.03142696805273544
+          }
+        },
+        "test": {
+          "accuracy": {
+            "media": 0.9687607277720564,
+            "desv": 0.0009709670871081541
+          },
+          "f1_macro": {
+            "media": 0.8347445475615912,
+            "desv": 0.02532835665872648
+          },
+          "recall_sobremaduro": {
+            "media": 0.4166666666666667,
+            "desv": 0.11785113019775792
+          }
+        },
+        "val_test": {
+          "accuracy": {
+            "media": 0.9621304999318895,
+            "desv": 0.0003852918028533606
+          },
+          "f1_macro": {
+            "media": 0.8127783938443307,
+            "desv": 0.005898703078604618
+          },
+          "recall_sobremaduro": {
+            "media": 0.2807017543859649,
+            "desv": 0.024810764252159563
+          }
+        }
+      },
+      "Reales + sintéticos FM + aumento clásico": {
+        "val": {
+          "accuracy": {
+            "media": 0.9557362240289069,
+            "desv": 0.0015968987831674994
+          },
+          "f1_macro": {
+            "media": 0.7650282780310356,
+            "desv": 0.0026893670171358173
+          },
+          "recall_sobremaduro": {
+            "media": 0.13333333333333333,
+            "desv": 0.0
+          }
+        },
+        "test": {
+          "accuracy": {
+            "media": 0.9642979745966359,
+            "desv": 0.001750435809678274
+          },
+          "f1_macro": {
+            "media": 0.7897420956834115,
+            "desv": 0.008097713680737239
+          },
+          "recall_sobremaduro": {
+            "media": 0.25,
+            "desv": 0.0
+          }
+        },
+        "val_test": {
+          "accuracy": {
+            "media": 0.9591336330200245,
+            "desv": 0.0013346899565634825
+          },
+          "f1_macro": {
+            "media": 0.7712552453911207,
+            "desv": 0.00318492473747197
+          },
+          "recall_sobremaduro": {
+            "media": 0.15789473684210525,
+            "desv": 0.0
+          }
+        }
+      }
+    },
+    "semillas": [
+      0,
+      1,
+      2
+    ],
+    "sinteticos_sobremaduro_anadidos": 997,
+    "sobremaduro_reales": {
+      "train": 63,
+      "val": 15,
+      "test": 4
+    },
+    "nota": "Clasificador CNN pequeño (64×64) entrenado desde cero; mismas épocas y sin selección sobre test. El recall de sobremaduro se apoya en muy pocos frutos reales."
+  },
+  "consistencia_condicion": {
+    "por_muestreador": {
+      "prior": {
+        "global": 0.3083333373069763,
+        "inmaduro": 0.23333333432674408,
+        "semimaduro": 0.0,
+        "maduro": 1.0,
+        "sobremaduro": 0.0
+      },
+      "RealNVP": {
+        "global": 0.5016666650772095,
+        "inmaduro": 1.0,
+        "semimaduro": 0.006666666828095913,
+        "maduro": 1.0,
+        "sobremaduro": 0.0
+      },
+      "Flow Matching": {
+        "global": 0.5008333325386047,
+        "inmaduro": 1.0,
+        "semimaduro": 0.0033333334140479565,
+        "maduro": 1.0,
+        "sobremaduro": 0.0
+      }
+    },
+    "exactitud_del_juez_en_reales": 0.9615856409072876,
+    "nota": "Fracción de imágenes generadas que un clasificador entrenado solo con reales asigna a la etapa solicitada."
+  }
+}

@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.git/
+.env
+.env.*
+data/raw/
+data/crops/
+data/cache/
+runs/
+runs_retrained/
+notebooks_antiguos/
+informe/
+*.ipynb
+*.joblib

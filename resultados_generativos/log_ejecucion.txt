@@ -1,0 +1,147 @@
+[09:48:40] Entrenando CVAE con todos los recortes, beta=0.0005
+[09:49:22]   beta=0.0005 cond=True época 01: train=0.06535 val_mse=0.04236 val_kl=2.3 (41s)
+[09:50:05]   beta=0.0005 cond=True época 02: train=0.03897 val_mse=0.03604 val_kl=3.4 (42s)
+[09:50:45]   beta=0.0005 cond=True época 03: train=0.02840 val_mse=0.02264 val_kl=6.5 (40s)
+[09:51:28]   beta=0.0005 cond=True época 04: train=0.02360 val_mse=0.01911 val_kl=6.9 (43s)
+[09:52:11]   beta=0.0005 cond=True época 05: train=0.02129 val_mse=0.01535 val_kl=7.6 (43s)
+[09:52:55]   beta=0.0005 cond=True época 06: train=0.02037 val_mse=0.01492 val_kl=8.0 (44s)
+[09:53:39]   beta=0.0005 cond=True época 07: train=0.01977 val_mse=0.01360 val_kl=7.7 (44s)
+[09:54:22]   beta=0.0005 cond=True época 08: train=0.01956 val_mse=0.01309 val_kl=8.2 (43s)
+[09:55:05]   beta=0.0005 cond=True época 09: train=0.01936 val_mse=0.01266 val_kl=8.3 (43s)
+[09:55:48]   beta=0.0005 cond=True época 10: train=0.01910 val_mse=0.01237 val_kl=8.8 (43s)
+[09:56:30]   beta=0.0005 cond=True época 11: train=0.01877 val_mse=0.01246 val_kl=8.6 (43s)
+[09:57:10]   beta=0.0005 cond=True época 12: train=0.01853 val_mse=0.01248 val_kl=8.3 (40s)
+[09:57:49]   beta=0.0005 cond=True época 13: train=0.01852 val_mse=0.01179 val_kl=8.6 (38s)
+[09:58:27]   beta=0.0005 cond=True época 14: train=0.01839 val_mse=0.01145 val_kl=9.4 (38s)
+[09:59:06]   beta=0.0005 cond=True época 15: train=0.01810 val_mse=0.01128 val_kl=8.9 (39s)
+[09:59:44]   beta=0.0005 cond=True época 16: train=0.01788 val_mse=0.01094 val_kl=9.1 (38s)
+[10:00:22]   beta=0.0005 cond=True época 17: train=0.01745 val_mse=0.01071 val_kl=9.0 (38s)
+[10:01:02]   beta=0.0005 cond=True época 18: train=0.01749 val_mse=0.01071 val_kl=8.9 (39s)
+[10:01:41]   beta=0.0005 cond=True época 19: train=0.01736 val_mse=0.01056 val_kl=9.1 (39s)
+[10:02:19]   beta=0.0005 cond=True época 20: train=0.01719 val_mse=0.01034 val_kl=9.4 (39s)
+[10:02:57]   beta=0.0005 cond=True época 21: train=0.01720 val_mse=0.01046 val_kl=9.3 (38s)
+[10:03:39]   beta=0.0005 cond=True época 22: train=0.01723 val_mse=0.01034 val_kl=9.2 (42s)
+[10:04:17]   beta=0.0005 cond=True época 23: train=0.01712 val_mse=0.01030 val_kl=9.3 (38s)
+[10:04:55]   beta=0.0005 cond=True época 24: train=0.01702 val_mse=0.01033 val_kl=9.5 (38s)
+[10:05:35]   beta=0.0005 cond=True época 25: train=0.01721 val_mse=0.01030 val_kl=9.3 (40s)
+[10:05:35] Entrenando fm sobre latentes (beta=0.0005)
+[10:06:05]   fm: 247 épocas, última {'epoch': 247, 'train_velocity_mse': 1.5903086224795089, 'val_velocity_mse': 1.6002942323684692}
+[10:06:05] Entrenando realnvp sobre latentes (beta=0.0005)
+[10:07:48]   realnvp: 243 épocas, última {'epoch': 243, 'train_nll': 67.73376496651561, 'val_nll': 67.8248062133789}
+[10:07:48] Entrenando CVAE con todos los recortes, beta=5e-05
+[10:08:24]   beta=5e-05 cond=True época 01: train=0.05926 val_mse=0.03816 val_kl=21.6 (36s)
+[10:09:01]   beta=5e-05 cond=True época 02: train=0.03005 val_mse=0.02223 val_kl=38.2 (37s)
+[10:09:37]   beta=5e-05 cond=True época 03: train=0.01852 val_mse=0.01270 val_kl=44.7 (36s)
+[10:10:14]   beta=5e-05 cond=True época 04: train=0.01546 val_mse=0.01137 val_kl=41.0 (36s)
+[10:10:50]   beta=5e-05 cond=True época 05: train=0.01397 val_mse=0.01033 val_kl=43.5 (36s)
+[10:11:26]   beta=5e-05 cond=True época 06: train=0.01314 val_mse=0.00945 val_kl=42.7 (36s)
+[10:12:03]   beta=5e-05 cond=True época 07: train=0.01251 val_mse=0.00938 val_kl=43.3 (37s)
+[10:12:39]   beta=5e-05 cond=True época 08: train=0.01207 val_mse=0.00865 val_kl=43.1 (36s)
+[10:13:16]   beta=5e-05 cond=True época 09: train=0.01162 val_mse=0.00827 val_kl=45.8 (36s)
+[10:13:52]   beta=5e-05 cond=True época 10: train=0.01136 val_mse=0.00818 val_kl=42.9 (37s)
+[10:14:28]   beta=5e-05 cond=True época 11: train=0.01100 val_mse=0.00779 val_kl=44.3 (36s)
+[10:15:06]   beta=5e-05 cond=True época 12: train=0.01073 val_mse=0.00758 val_kl=43.5 (38s)
+[10:15:44]   beta=5e-05 cond=True época 13: train=0.01070 val_mse=0.00761 val_kl=42.7 (38s)
+[10:16:27]   beta=5e-05 cond=True época 14: train=0.01060 val_mse=0.00738 val_kl=43.9 (43s)
+[10:17:08]   beta=5e-05 cond=True época 15: train=0.01044 val_mse=0.00719 val_kl=44.3 (41s)
+[10:17:47]   beta=5e-05 cond=True época 16: train=0.01044 val_mse=0.00710 val_kl=44.5 (40s)
+[10:18:25]   beta=5e-05 cond=True época 17: train=0.01020 val_mse=0.00711 val_kl=42.9 (37s)
+[10:19:01]   beta=5e-05 cond=True época 18: train=0.01018 val_mse=0.00693 val_kl=44.4 (36s)
+[10:19:38]   beta=5e-05 cond=True época 19: train=0.01003 val_mse=0.00688 val_kl=43.8 (37s)
+[10:20:15]   beta=5e-05 cond=True época 20: train=0.00992 val_mse=0.00677 val_kl=44.1 (37s)
+[10:20:52]   beta=5e-05 cond=True época 21: train=0.00991 val_mse=0.00671 val_kl=44.4 (37s)
+[10:21:31]   beta=5e-05 cond=True época 22: train=0.00986 val_mse=0.00665 val_kl=43.7 (38s)
+[10:22:13]   beta=5e-05 cond=True época 23: train=0.00976 val_mse=0.00657 val_kl=44.0 (43s)
+[10:23:01]   beta=5e-05 cond=True época 24: train=0.00963 val_mse=0.00654 val_kl=43.7 (48s)
+[10:23:43]   beta=5e-05 cond=True época 25: train=0.00971 val_mse=0.00647 val_kl=44.0 (43s)
+[10:23:44] Entrenando fm sobre latentes (beta=5e-05)
+[10:24:18]   fm: 247 épocas, última {'epoch': 247, 'train_velocity_mse': 1.496383023066025, 'val_velocity_mse': 1.5147068798542023}
+[10:24:18] Entrenando realnvp sobre latentes (beta=5e-05)
+[10:25:16]   realnvp: 111 épocas, última {'epoch': 111, 'train_nll': 58.57992544750991, 'val_nll': 62.178035736083984}
+[10:25:16] Entrenando CVAE con todos los recortes, beta=5e-06
+[10:26:04]   beta=5e-06 cond=True época 01: train=0.05711 val_mse=0.03898 val_kl=70.9 (48s)
+[10:26:52]   beta=5e-06 cond=True época 02: train=0.03007 val_mse=0.02398 val_kl=106.5 (48s)
+[10:27:40]   beta=5e-06 cond=True época 03: train=0.01652 val_mse=0.01245 val_kl=113.4 (47s)
+[10:28:27]   beta=5e-06 cond=True época 04: train=0.01273 val_mse=0.01070 val_kl=111.5 (48s)
+[10:29:16]   beta=5e-06 cond=True época 05: train=0.01110 val_mse=0.00975 val_kl=114.1 (48s)
+[10:30:04]   beta=5e-06 cond=True época 06: train=0.01028 val_mse=0.00900 val_kl=119.6 (48s)
+[10:30:47]   beta=5e-06 cond=True época 07: train=0.00969 val_mse=0.00830 val_kl=116.7 (43s)
+[10:31:25]   beta=5e-06 cond=True época 08: train=0.00912 val_mse=0.00796 val_kl=123.7 (38s)
+[10:32:03]   beta=5e-06 cond=True época 09: train=0.00869 val_mse=0.00747 val_kl=122.5 (38s)
+[10:32:41]   beta=5e-06 cond=True época 10: train=0.00843 val_mse=0.00721 val_kl=119.3 (38s)
+[10:33:19]   beta=5e-06 cond=True época 11: train=0.00807 val_mse=0.00715 val_kl=121.8 (38s)
+[10:33:57]   beta=5e-06 cond=True época 12: train=0.00779 val_mse=0.00679 val_kl=119.8 (39s)
+[10:34:38]   beta=5e-06 cond=True época 13: train=0.00758 val_mse=0.00646 val_kl=121.2 (41s)
+[10:35:19]   beta=5e-06 cond=True época 14: train=0.00731 val_mse=0.00614 val_kl=120.9 (41s)
+[10:36:01]   beta=5e-06 cond=True época 15: train=0.00702 val_mse=0.00589 val_kl=124.3 (42s)
+[10:36:43]   beta=5e-06 cond=True época 16: train=0.00689 val_mse=0.00571 val_kl=121.6 (42s)
+[10:37:23]   beta=5e-06 cond=True época 17: train=0.00665 val_mse=0.00557 val_kl=121.3 (41s)
+[10:38:03]   beta=5e-06 cond=True época 18: train=0.00656 val_mse=0.00549 val_kl=123.9 (40s)
+[10:38:43]   beta=5e-06 cond=True época 19: train=0.00643 val_mse=0.00540 val_kl=124.7 (41s)
+[10:39:23]   beta=5e-06 cond=True época 20: train=0.00634 val_mse=0.00537 val_kl=124.2 (40s)
+[10:40:04]   beta=5e-06 cond=True época 21: train=0.00635 val_mse=0.00530 val_kl=124.1 (41s)
+[10:40:46]   beta=5e-06 cond=True época 22: train=0.00628 val_mse=0.00526 val_kl=124.9 (42s)
+[10:41:26]   beta=5e-06 cond=True época 23: train=0.00627 val_mse=0.00523 val_kl=124.4 (40s)
+[10:42:07]   beta=5e-06 cond=True época 24: train=0.00617 val_mse=0.00521 val_kl=124.7 (41s)
+[10:42:48]   beta=5e-06 cond=True época 25: train=0.00623 val_mse=0.00520 val_kl=125.8 (41s)
+[10:42:48] Entrenando fm sobre latentes (beta=5e-06)
+[10:43:20]   fm: 300 épocas, última {'epoch': 300, 'train_velocity_mse': 1.1618684865322848, 'val_velocity_mse': 1.2080276310443878}
+[10:43:20] Entrenando realnvp sobre latentes (beta=5e-06)
+[10:44:05]   realnvp: 103 épocas, última {'epoch': 103, 'train_nll': 24.84772603230412, 'val_nll': 33.381614685058594}
+[10:44:05] Entrenando VAE sin condición (ablación)
+[10:44:42]   beta=5e-05 cond=False época 01: train=0.05855 val_mse=0.04141 val_kl=15.5 (37s)
+[10:45:18]   beta=5e-05 cond=False época 02: train=0.03946 val_mse=0.03755 val_kl=15.5 (36s)
+[10:45:55]   beta=5e-05 cond=False época 03: train=0.02696 val_mse=0.01664 val_kl=36.7 (37s)
+[10:46:33]   beta=5e-05 cond=False época 04: train=0.01788 val_mse=0.01352 val_kl=42.0 (38s)
+[10:47:10]   beta=5e-05 cond=False época 05: train=0.01527 val_mse=0.01176 val_kl=40.6 (37s)
+[10:47:46]   beta=5e-05 cond=False época 06: train=0.01436 val_mse=0.01104 val_kl=40.5 (37s)
+[10:48:25]   beta=5e-05 cond=False época 07: train=0.01354 val_mse=0.01015 val_kl=40.2 (39s)
+[10:49:05]   beta=5e-05 cond=False época 08: train=0.01295 val_mse=0.00962 val_kl=38.7 (39s)
+[10:49:43]   beta=5e-05 cond=False época 09: train=0.01235 val_mse=0.00921 val_kl=40.9 (39s)
+[10:50:24]   beta=5e-05 cond=False época 10: train=0.01198 val_mse=0.00890 val_kl=38.4 (41s)
+[10:51:02]   beta=5e-05 cond=False época 11: train=0.01156 val_mse=0.00851 val_kl=40.2 (38s)
+[10:51:41]   beta=5e-05 cond=False época 12: train=0.01124 val_mse=0.00830 val_kl=39.1 (39s)
+[10:52:20]   beta=5e-05 cond=False época 13: train=0.01105 val_mse=0.00807 val_kl=39.5 (39s)
+[10:52:59]   beta=5e-05 cond=False época 14: train=0.01095 val_mse=0.00785 val_kl=40.6 (39s)
+[10:53:38]   beta=5e-05 cond=False época 15: train=0.01076 val_mse=0.00776 val_kl=41.1 (39s)
+[10:54:19]   beta=5e-05 cond=False época 16: train=0.01072 val_mse=0.00767 val_kl=39.8 (41s)
+[10:54:58]   beta=5e-05 cond=False época 17: train=0.01050 val_mse=0.00757 val_kl=41.1 (40s)
+[10:55:38]   beta=5e-05 cond=False época 18: train=0.01044 val_mse=0.00739 val_kl=40.4 (40s)
+[10:56:19]   beta=5e-05 cond=False época 19: train=0.01023 val_mse=0.00721 val_kl=42.0 (41s)
+[10:57:01]   beta=5e-05 cond=False época 20: train=0.00998 val_mse=0.00687 val_kl=43.0 (42s)
+[10:57:41]   beta=5e-05 cond=False época 21: train=0.00975 val_mse=0.00655 val_kl=43.8 (40s)
+[10:58:20]   beta=5e-05 cond=False época 22: train=0.00955 val_mse=0.00641 val_kl=42.9 (39s)
+[10:58:57]   beta=5e-05 cond=False época 23: train=0.00941 val_mse=0.00628 val_kl=43.7 (37s)
+[10:59:34]   beta=5e-05 cond=False época 24: train=0.00928 val_mse=0.00624 val_kl=43.9 (37s)
+[11:00:12]   beta=5e-05 cond=False época 25: train=0.00933 val_mse=0.00618 val_kl=43.9 (38s)
+[11:00:13] Extrayendo activaciones Inception de recortes reales...
+[11:04:53]   piso real: {'fid': 23.912924797201867, 'kid_x1000': 1.1815977388877297, 'kid_desv': 0.5391062040333121, 'n': 1000}
+[11:06:14]   CVAE anterior (125 recortes) · prior: FID=354.52 KID×1000=365.77±2.87
+.\generative_lab.py:374: LinAlgWarning: Matrix is singular. The result might be inaccurate or the array might not have a square root.
+  covmean = linalg.sqrtm(s1.dot(s2))
+[11:07:37]   CVAE anterior (125 recortes) · reconstrucción: FID=388.62 KID×1000=419.27±2.65
+[11:08:59]   VAE sin condición β=5e-05 · prior: FID=223.37 KID×1000=178.84±1.92
+[11:10:25]   CVAE β=0.0005 · reconstrucción: FID=317.27 KID×1000=311.43±4.78
+[11:11:56]   CVAE β=0.0005 · prior: FID=293.77 KID×1000=281.66±4.82
+[11:13:25]   CVAE β=0.0005 · RealNVP: FID=286.33 KID×1000=268.75±3.93
+[11:14:55]   CVAE β=0.0005 · Flow Matching: FID=286.53 KID×1000=269.54±4.49
+[11:16:29]   CVAE β=5e-05 · reconstrucción: FID=250.63 KID×1000=230.41±4.32
+[11:17:59]   CVAE β=5e-05 · prior: FID=221.47 KID×1000=177.60±1.91
+[11:19:27]   CVAE β=5e-05 · RealNVP: FID=251.52 KID×1000=241.27±4.39
+[11:20:59]   CVAE β=5e-05 · Flow Matching: FID=253.93 KID×1000=245.57±4.57
+[11:22:32]   CVAE β=5e-06 · reconstrucción: FID=220.51 KID×1000=188.87±3.30
+[11:24:01]   CVAE β=5e-06 · prior: FID=251.96 KID×1000=228.15±2.23
+[11:25:28]   CVAE β=5e-06 · RealNVP: FID=232.48 KID×1000=208.82±3.87
+[11:26:53]   CVAE β=5e-06 · Flow Matching: FID=232.87 KID×1000=207.99±3.74
+[11:28:29]   KID por etapa (prior): {'inmaduro': {'kid_x1000': 250.8391917504712, 'kid_desv': 1.9823434151049917, 'n_reales': 1782}, 'semimaduro': {'kid_x1000': 246.7386594266997, 'kid_desv': 1.5007481700197018, 'n_reales': 748}, 'maduro': {'kid_x1000': 239.3248127860321, 'kid_desv': 1.7997216959030786, 'n_reales': 1375}, 'sobremaduro': {'kid_x1000': 285.31390311543447, 'kid_desv': 6.638271388340752, 'n_reales': 82}}
+[11:29:57]   KID por etapa (RealNVP): {'inmaduro': {'kid_x1000': 224.37657410079356, 'kid_desv': 2.4667978807207755, 'n_reales': 1782}, 'semimaduro': {'kid_x1000': 292.84383666235846, 'kid_desv': 1.466858393861731, 'n_reales': 748}, 'maduro': {'kid_x1000': 230.0380971876554, 'kid_desv': 2.2687414845487583, 'n_reales': 1375}, 'sobremaduro': {'kid_x1000': 317.7056332510627, 'kid_desv': 9.852238040594335, 'n_reales': 82}}
+[11:31:29]   KID por etapa (Flow Matching): {'inmaduro': {'kid_x1000': 229.82407605222892, 'kid_desv': 2.487728294047852, 'n_reales': 1782}, 'semimaduro': {'kid_x1000': 277.55856369210306, 'kid_desv': 1.477484272574436, 'n_reales': 748}, 'maduro': {'kid_x1000': 225.69919193689933, 'kid_desv': 2.2635458773611066, 'n_reales': 1375}, 'sobremaduro': {'kid_x1000': 295.9480463390167, 'kid_desv': 9.185552693717229, 'n_reales': 82}}
+[11:31:29] Experimento de utilidad: clasificador de madurez
+[11:39:25]   Solo reales: {'accuracy': {'media': 0.9611769513690233, 'desv': 0.00033367248914087063}, 'f1_macro': {'media': 0.7976753456721507, 'desv': 0.0019165822190007824}, 'recall_sobremaduro': {'media': 0.21052631578947367, 'desv': 0.0}}
+[11:47:17]   Reales + aumento clásico: {'accuracy': {'media': 0.9591336330200245, 'desv': 0.0017338131128398872}, 'f1_macro': {'media': 0.7710037188099322, 'desv': 0.019838437467256304}, 'recall_sobremaduro': {'media': 0.14035087719298245, 'desv': 0.049621528504319126}}
+[11:56:19]   Reales + sobremuestreo + aumento clásico: {'accuracy': {'media': 0.9493257049448304, 'desv': 0.003933940628849939}, 'f1_macro': {'media': 0.8098367375836535, 'desv': 0.013060550635989487}, 'recall_sobremaduro': {'media': 0.8070175438596491, 'desv': 0.06564311204866566}}
+[12:05:18]   Reales + sintéticos FM: {'accuracy': {'media': 0.9621304999318895, 'desv': 0.0003852918028533606}, 'f1_macro': {'media': 0.8127783938443307, 'desv': 0.005898703078604618}, 'recall_sobremaduro': {'media': 0.2807017543859649, 'desv': 0.024810764252159563}}
+[12:14:54]   Reales + sintéticos FM + aumento clásico: {'accuracy': {'media': 0.9591336330200245, 'desv': 0.0013346899565634825}, 'f1_macro': {'media': 0.7712552453911207, 'desv': 0.00318492473747197}, 'recall_sobremaduro': {'media': 0.15789473684210525, 'desv': 0.0}}
+[12:15:07]   consistencia: {'prior': {'global': 0.3083333373069763, 'inmaduro': 0.23333333432674408, 'semimaduro': 0.0, 'maduro': 1.0, 'sobremaduro': 0.0}, 'RealNVP': {'global': 0.5016666650772095, 'inmaduro': 1.0, 'semimaduro': 0.006666666828095913, 'maduro': 1.0, 'sobremaduro': 0.0}, 'Flow Matching': {'global': 0.5008333325386047, 'inmaduro': 1.0, 'semimaduro': 0.0033333334140479565, 'maduro': 1.0, 'sobremaduro': 0.0}}
+[12:15:07] Generando figuras...
+[12:15:10] Listo. Resultados en .\resultados_generativos
