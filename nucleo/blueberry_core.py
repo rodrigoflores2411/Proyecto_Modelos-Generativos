@@ -463,10 +463,15 @@ def predict_temporal(crop,stage,regressor_bundle):
     return max(0.,float(regressor_bundle["model"].predict(x)[0]))
 
 
-def detect_fruits(image:Image.Image,yolo,conf:float=0.25):
+def detect_fruits(image:Image.Image,yolo,conf:float=0.25,imgsz:int=640):
     """Predice por fruto; asigna la condición al resultado de YOLO, nunca al CVAE."""
-    rgb=np.asarray(image.convert("RGB"))
-    result=yolo.predict(source=rgb,conf=conf,verbose=False)[0]
+    photo=image.convert("RGB")
+    rgb=np.asarray(photo)
+    # Ultralytics interpreta ndarray como BGR y PIL como RGB. Mantener PIL
+    # evita invertir rojo/azul, especialmente relevante para la madurez.
+    # No heredar imgsz=320 del entrenamiento al analizar fotos grandes.
+    # retina_masks devuelve máscaras en coordenadas de la foto original.
+    result=yolo.predict(source=photo,conf=conf,imgsz=imgsz,retina_masks=True,verbose=False)[0]
     class_map=get_names(yolo.names)
     detections=[]
     if result.boxes is None: return detections

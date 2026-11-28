@@ -29,7 +29,7 @@ class Box:
 
 class FakeYOLO:
     names = ['immature', 'semi-mature', 'mature', 'overmature']
-    def predict(self, source, conf, verbose):
+    def predict(self, source, conf, verbose, **kwargs):
         class Output:
             boxes = [Box(0, 0.91, [5, 5, 70, 70]), Box(2, 0.78, [78, 5, 145, 70])]
             masks = None
@@ -47,6 +47,25 @@ class TestExtended(unittest.TestCase):
             open_photo(b'not an image')
         with self.assertRaises(InvalidPhoto):
             open_photo(b'\x00' * (MAX_BYTES + 1))
+
+    def test_yolo_receives_rgb_photo_and_explicit_resolution(self):
+        # Un color asimétrico descubre la inversión RGB/BGR que las fotos
+        # grises de las pruebas de exportación no podían detectar.
+        photo = Image.new('RGB', (155, 100), (210, 35, 70))
+        class RecordingYOLO(FakeYOLO):
+            def predict(inner, source, conf, verbose, **kwargs):
+                self.assertIsInstance(source, Image.Image)
+                self.assertEqual(source.getpixel((10, 10)), (210, 35, 70))
+                self.assertEqual(kwargs['imgsz'], 960)
+                self.assertTrue(kwargs['retina_masks'])
+                return super().predict(source, conf, verbose, **kwargs)
+        result = analyze_image(photo, 'rgb.png', RecordingYOLO(), image_size=960)
+        self.assertEqual(result['visuals'][0]['crop'].getpixel((10, 10)), (210, 35, 70))
+        self.assertEqual(result['detection_settings']['image_size'], 960)
+
+    def test_invalid_detection_resolution(self):
+        with self.assertRaisesRegex(ValueError, 'YOLO'):
+            analyze_image(self.photo, 'photo.png', FakeYOLO(), image_size=777)
 
     def test_inference_and_reports_without_auxiliary_models(self):
         analysis = analyze_image(self.photo, '../reporte.png', FakeYOLO(), confidence=0.3)

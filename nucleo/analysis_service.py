@@ -82,14 +82,17 @@ def _overlay(image: Image.Image, detected: list[dict]) -> Image.Image:
 
 
 def analyze_image(image: Image.Image, filename: str, yolo, cvae_bundle=None,
-                  temporal_bundle=None, confidence: float = 0.30, flow_bundle=None) -> dict:
+                  temporal_bundle=None, confidence: float = 0.30, flow_bundle=None,
+                  image_size: int = 640) -> dict:
     """Procesa 1 imagen; `items` contiene resultados serializables y `visuals` PIL.
 
     Un fallo de un modelo auxiliar solo invalida ese módulo de ese fruto.
     """
     if not (0.05 <= confidence <= 0.95):
         raise ValueError("confidence debe estar entre 0.05 y 0.95")
-    detections = detect_fruits(image, yolo, conf=confidence)
+    if image_size not in (320, 640, 960, 1280):
+        raise ValueError("Resolución YOLO no válida. Use 320, 640, 960 o 1280.")
+    detections = detect_fruits(image, yolo, conf=confidence, imgsz=image_size)
     if len(detections) > MAX_FRUITS_PER_IMAGE:
         raise ValueError(f"Se detectaron más de {MAX_FRUITS_PER_IMAGE} frutos. Divida la imagen.")
     rows, visuals = [], []
@@ -142,7 +145,8 @@ def analyze_image(image: Image.Image, filename: str, yolo, cvae_bundle=None,
         visuals.append(visual)
     return {"filename": safe_name(filename), "items": rows,
             "annotated": _overlay(image, detections), "visuals": visuals,
-            "analyzed_at_utc": datetime.now(timezone.utc).isoformat()}
+            "analyzed_at_utc": datetime.now(timezone.utc).isoformat(),
+            "detection_settings": {"confidence": confidence, "image_size": image_size}}
 
 
 def summarize(analyses: list[dict]) -> dict:

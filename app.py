@@ -133,6 +133,11 @@ with st.sidebar:
     st.write(f"{'✅' if FM_WEIGHTS.is_file() else '⚪'} Flow Matching")
     st.write(f"{'✅' if TCVAE_WEIGHTS.is_file() else '⚪'} Temporal CVAE")
     conf = st.slider("Confianza YOLO", min_value=0.1, max_value=0.9, value=0.30, step=0.05)
+    detection_size = st.selectbox("Resolución de detección", [640, 960, 1280, 320],
+                                format_func=lambda n: f"{n} píxeles")
+    st.caption("Si faltan frutos pequeños, pruebe 960 píxeles y confianza 0.15–0.20. "
+               "Una confianza menor admite más falsos positivos; más resolución consume más memoria y tiempo. "
+               "Después de cambiar estos valores, pulse Analizar lote de nuevo.")
     st.caption("Ruta de pesos y modelos configurable mediante variables de entorno. La ausencia de un modelo se informa explícitamente.")
     st.divider()
     st.subheader("Reglas del reporte de lote")
@@ -181,7 +186,8 @@ with tab_analyze:
                 for index, file in enumerate(files, 1):
                     try:
                         image = open_photo(file.getvalue())
-                        analyses.append(analyze_image(image, file.name, model, cvae, temporal, conf, nf))
+                        analyses.append(analyze_image(image, file.name, model, cvae, temporal, conf, nf,
+                                                      image_size=detection_size))
                     except (InvalidPhoto, ValueError, RuntimeError, OSError) as exc:
                         errors.append(f"{file.name}: {exc}")
                     progress.progress(index / len(files), text=f"Procesadas: {index}/{len(files)}")
@@ -262,6 +268,13 @@ with tab_analyze:
         img_idx = st.selectbox("Fotografía", range(len(analyses)),
                                format_func=lambda n: f"{n+1}. {analyses[n]['filename']} ({len(analyses[n]['items'])} frutos)")
         current = analyses[img_idx]
+        settings = current.get("detection_settings")
+        if settings:
+            st.caption(f"Este análisis usó confianza {settings['confidence']:.0%} y "
+                       f"resolución {settings['image_size']} píxeles.")
+        if not current["items"]:
+            st.warning("No se detectaron frutos en esta fotografía. Pruebe más resolución o menor confianza "
+                       "y vuelva a analizar. Si persiste, la imagen puede diferir de los datos del detector.")
         left, right = st.columns([1.15, 1])
         with left:
             st.image(current["annotated"], caption="Detecciones YOLO y clasificación de madurez", use_container_width=True)
