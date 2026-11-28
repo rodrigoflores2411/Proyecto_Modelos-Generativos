@@ -1,7 +1,8 @@
 # Instalar PyTorch apropiado para CUDA desde https://pytorch.org/get-started/locally/
 numpy>=1.26,<3
 pillow>=10
-opencv-python-headless>=4.8
+# Ultralytics requiere esta variante; packages.txt aporta sus bibliotecas en Streamlit Cloud.
+opencv-python>=4.8
 pyyaml>=6
 matplotlib>=3.8
 scikit-learn>=1.4
